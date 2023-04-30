@@ -10,7 +10,7 @@ Another expectation is that the distribution method itself will not create exces
 
 ## Scalability
 
-## Degradation
+## Below the Break Even Point
 
 # Next steps
  
