@@ -11,9 +11,35 @@ Each benchmark runs the same computation for the same range of workloads with nu
 To find the break even point, that is the point where there is no improvement of performance when using the command executor, the suite is to be run for workload where `N` is of different order of magnitude. 
 
 # Analysis
+The benchmark was run on a MacBook Pro, without reaching memory or CPU limits. See system details below.
+
+## Software
+
+    System Software Overview:
+
+      System Version: macOS 12.2.1 (21D62)
+      Kernel Version: Darwin 21.3.0
+      Boot Volume: Macintosh HD
+      Boot Mode: Normal
+      Computer Name: *****
+      User Name: *****
+      Secure Virtual Memory: Enabled
+      System Integrity Protection: Enabled
+      Time since boot: 55 days 21:54
+
+## Hardware
+
+    Hardware Overview:
+
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro18,2
+      Chip: Apple M1 Max
+      Total Number of Cores: 10 (8 performance and 2 efficiency)
+      Memory: 32 GB      
+      
 
 ## Scalability
- 
+
 ![Blocking Queue - 200 commands - work unit 10000](https://user-images.githubusercontent.com/122003456/235414598-727d804a-b8ad-4520-871b-5fd8be33bf44.png)
 
 
@@ -29,6 +55,16 @@ To find the break even point, that is the point where there is no improvement of
 ![Blocking Queue - 200 commands - work unit 1](https://user-images.githubusercontent.com/122003456/235414587-52e8d85f-060d-4f5d-9e85-44cd5c45367f.png)
 
 # Next steps
+
+![Scalability - Blocking Queue - 200 cmd - work unit 1](https://user-images.githubusercontent.com/122003456/235425978-c6dbb2fa-e96e-4739-9300-2a48a88e14d9.png)
+![Scalability - Blocking Queue - 200 cmd - work unit 10](https://user-images.githubusercontent.com/122003456/235425983-cfd3183d-5805-4974-8bba-f69a0df63537.png)
+![Scalability - Blocking Queue - 200 cmd - work unit 100](https://user-images.githubusercontent.com/122003456/235425984-509b2198-a1f7-4fa6-84b9-709def5f33c5.png)
+![Scalability - Blocking Queue - 200 cmd - work unit 1000](https://user-images.githubusercontent.com/122003456/235425987-d98d1d7a-0413-4b0c-91ad-2ae1637c800a.png)
+![Scalability - Blocking Queue - 200 cmd - work unit 10000](https://user-images.githubusercontent.com/122003456/235425990-2dd942e7-5e7d-4a89-a6e6-779f5dc9f4aa.png)
+
+
+
+
 
 
  
