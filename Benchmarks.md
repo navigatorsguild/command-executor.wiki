@@ -13,8 +13,22 @@ To find the break even point, that is the point where there is no improvement of
 # Analysis
 
 ## Scalability
+ 
+![Blocking Queue - 200 commands - work unit 10000](https://user-images.githubusercontent.com/122003456/235414598-727d804a-b8ad-4520-871b-5fd8be33bf44.png)
+
+
+![Blocking Queue - 200 commands - work unit 1000](https://user-images.githubusercontent.com/122003456/235414597-bee22451-79f2-467c-b54e-1bea8d52ae52.png)
+
+
+![Blocking Queue - 200 commands - work unit 100](https://user-images.githubusercontent.com/122003456/235414595-4c821b89-6dbe-415b-8856-34053229cd75.png)
+
+![Blocking Queue - 200 commands - work unit 10](https://user-images.githubusercontent.com/122003456/235414590-2bde55f9-b950-4447-9fba-efa926712857.png)
 
 ## Below the Break Even Point
 
+![Blocking Queue - 200 commands - work unit 1](https://user-images.githubusercontent.com/122003456/235414587-52e8d85f-060d-4f5d-9e85-44cd5c45367f.png)
+
 # Next steps
+
+
  
